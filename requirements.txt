@@ -1,0 +1,11 @@
+langchain
+langchain-core
+langchain-community
+langgraph
+langchain-chroma
+pypdf
+chromadb
+sentence-transformers
+docling
+langchain-docling
+langchain-ollama
